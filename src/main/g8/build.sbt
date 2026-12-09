@@ -13,3 +13,5 @@ Compile / scalacOptions ++= Seq(
   "-encoding", "utf8"
 )
 
+Global / cancelable := true
+
